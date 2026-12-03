@@ -1,0 +1,6 @@
+{
+  "acceptance_pass_rate": 0.64,
+  "unit_coverage": 0.89,
+  "open_blockers": 0,
+  "subtype": "integration"
+}
